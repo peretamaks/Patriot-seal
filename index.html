@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Патріот тюлень</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div id="start-screen" class="screen">
+            <h2>Патріот тюлень</h2>
+            <button id="start-btn">Почати</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hide">
+            <div class="header">
+                <span id="timer">Час: 15</span>
+                <span id="score-display">Бали: 0</span>
+            </div>
+            <h2 id="question-text">Запитання</h2>
+            <div id="answers-container"></div>
+        </div>
+
+        <!-- Контейнер для тюленя та іконок -->
+        <div class="seal-container">
+            <div id="status-icons">
+                <span id="wrong-icon" class="icon hide">❌</span>
+                <span id="warning-icon" class="icon hide">❓</span>
+            </div>
+            <img id="seal-image" class="quiz-image" src="https://animalfactguide.com/wp-content/uploads/2025/02/harp-seal-pup.jpg" alt="Harp seal pup">
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <h2>Квіз завершено!</h2>
+            <p class="result-text"></p>
+            <button id="restart-btn">Спробувати ще</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
