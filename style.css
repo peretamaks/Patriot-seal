@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Galindo&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: 'Galindo', sans-serif;
+    font-weight: bold;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzv_Te0_zSbtLIiMD92c5JKs5SmGtjOu4txNZccNClXw&s=10);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.app-container {
+    background-color: #04b9bf;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 400px;
+}
+
+/* Контейнер для іконок та тюленя */
+.seal-container {
+    position: fixed;
+    bottom: 5px;
+    right: 455px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1000;
+}
+
+#status-icons {
+    font-size: 40px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quiz-image {
+    max-width: 170px;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.8s ease-in-out;
+}
+
+.rotate-360 { transform: rotate(360deg); }
+
+#answers-container { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 20px; }
+.answer-btn { padding: 12px; border-radius: 5px; cursor: pointer; width: 48%; border: 5px dotted #e30b0b; background-color: #50048a; color: white; }
+.hide { display: none !important; }
+.correct { background-color: rgb(0, 128, 0) !important; color: white; }
+.wrong { background-color: rgb(189, 0, 0) !important; color: white; }
+#start-btn, #restart-btn { padding: 10px 20px; border-radius: 5px; cursor: pointer; background-color: #000000; color: white; border: none; margin-top: 15px; }
